@@ -1,0 +1,22 @@
+# Secrets and credentials
+.env
+.env.*
+passwd
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Logs and temporary files
+*.log
+*.pid
+*.swp
+*~
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
