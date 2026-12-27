@@ -15,7 +15,7 @@ const char* wifi_password = "PASSWORD_WIFI";
 // ==========================================
 
 // Gunakan domain yang terdaftar pada sertifikat TLS.
-const char* mqtt_server = "mqtt.domainkamu.com";
+const char* mqtt_server = "mysuka.web.id/archive";
 const int mqtt_port = 8883;
 
 // Akun yang dibuat melalui setup-users.sh
