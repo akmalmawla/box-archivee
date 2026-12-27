@@ -7,8 +7,8 @@
 // 1. WIFI CONFIGURATION
 // ==========================================
 
-const char* ssid = "NAMA_WIFI";
-const char* wifi_password = "PASSWORD_WIFI";
+const char* ssid = "Kost Merah";
+const char* wifi_password = "plastik1kiloan";
 
 // ==========================================
 // 2. MQTT SERVER CONFIGURATION
